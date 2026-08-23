@@ -1,0 +1,31 @@
+# MATLAB autosave / temp
+*.asv
+*.autosave
+
+# Compiled/generated MATLAB artifacts
+*.mex*
+*.p
+slprj/
+codegen/
+*.slxc
+
+# Animation/plot output produced by mission_animation.m (ANIM.save)
+apollo13_mission.mp4
+apollo13_mission.avi
+apollo13_mission.gif
+*.mp4
+*.avi
+*.gif
+
+# MAT-files with cached/large numeric output (none tracked by default;
+# keep small, hand-written .mat fixtures out of this rule if ever added)
+*.mat
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor/IDE
+.vscode/
+*.swp
